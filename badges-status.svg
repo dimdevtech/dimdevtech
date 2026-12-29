@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="730" height="42" viewBox="0 0 730 42" role="img" aria-label="Portofolio dan fokus Dimas">
+<g>
+    <rect x="4" y="4" width="329" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="21" cy="21" r="5" fill="#7ee787"/>
+    <text x="35" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">PORTOFOLIO · DIMDEVTECH.GITHUB.IO</text>
+  </g>
+<g>
+    <rect x="345" y="4" width="381" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="362" cy="21" r="5" fill="#f2c14e"/>
+    <text x="376" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">FOKUS · IT SUPPORT &amp; TEKNISI ELEKTRONIK</text>
+  </g>
+</svg>

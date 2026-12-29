@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="621" height="88" viewBox="0 0 621 88" role="img" aria-label="Keahlian Dimas">
+<g>
+    <rect x="4" y="4" width="132" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="21" cy="21" r="5" fill="#f7df1e"/>
+    <text x="35" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">JAVASCRIPT</text>
+  </g>
+<g>
+    <rect x="148" y="4" width="132" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="165" cy="21" r="5" fill="#4da3ff"/>
+    <text x="179" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">TYPESCRIPT</text>
+  </g>
+<g>
+    <rect x="292" y="4" width="89" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="309" cy="21" r="5" fill="#61dafb"/>
+    <text x="323" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">REACT</text>
+  </g>
+<g>
+    <rect x="393" y="4" width="106" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="410" cy="21" r="5" fill="#f4ecd8"/>
+    <text x="424" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">NEXT.JS</text>
+  </g>
+<g>
+    <rect x="511" y="4" width="106" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="528" cy="21" r="5" fill="#7ee787"/>
+    <text x="542" y="26" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">NODE.JS</text>
+  </g>
+<g>
+    <rect x="39" y="50" width="80" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="56" cy="67" r="5" fill="#e07a4a"/>
+    <text x="70" y="72" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">RUST</text>
+  </g>
+<g>
+    <rect x="131" y="50" width="71" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="148" cy="67" r="5" fill="#5b8def"/>
+    <text x="162" y="72" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">C++</text>
+  </g>
+<g>
+    <rect x="214" y="50" width="132" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="231" cy="67" r="5" fill="#7aa5e8"/>
+    <text x="245" y="72" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">POSTGRESQL</text>
+  </g>
+<g>
+    <rect x="358" y="50" width="89" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="375" cy="67" r="5" fill="#f2c14e"/>
+    <text x="389" y="72" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">LINUX</text>
+  </g>
+<g>
+    <rect x="459" y="50" width="123" height="34" rx="4" fill="#0e4d38" stroke="#c98a3d" stroke-width="1.4"/>
+    <circle cx="476" cy="67" r="5" fill="#e35d6a"/>
+    <text x="490" y="72" font-family="ui-monospace, Consolas, monospace" font-size="13" letter-spacing="1" fill="#f4ecd8">SOLDERING</text>
+  </g>
+</svg>
