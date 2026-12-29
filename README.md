@@ -25,7 +25,7 @@ Di luar meja servis, aku juga bikin software sendiri. Jadi kalau perangkatmu rus
 
 ## Proyek yang lagi jalan
 
-- 🎙️ **[Avatar Studio](https://github.com/dimdevtech/Aplikasi-track-face)** — aplikasi avatar VTuber desktop open-source pakai C++, SDL2, OpenGL, dan Live2D, sudah dipakai sekitar 80–85 pengguna awal.
+- 🎙️ **[Avatar Studio](https://github.com/dimdevtech/Avatar-Studio)** — aplikasi avatar VTuber desktop open-source pakai C++, SDL2, OpenGL, dan Live2D, sudah dipakai sekitar 80–85 pengguna awal.
 - 🛍️ **[OneDay](https://github.com/dimdevtech/OneDay)** — e-commerce streetwear full pakai Next.js: katalog, keranjang, checkout QRIS, dashboard admin, stok, voucher, laporan keuangan.
 - 🧑‍💻 **Custom AI Agent** — agent AI berbasis JavaScript dengan antarmuka terminal, hasil ngoprek sendiri.
 - 🐰 **PNGtuber** — aplikasi PNGtuber desktop pakai Rust + Slint, ringan dan ngebut.
