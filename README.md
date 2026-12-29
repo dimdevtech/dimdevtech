@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://dimdevtech.github.io"><img src="https://img.shields.io/badge/portofolio-dimdevtech.github.io-0e4d38?style=flat-square&logo=githubpages&logoColor=f4ecd8" alt="Portofolio"/></a>
   <img src="https://img.shields.io/badge/basis-Mayong%2C%20Jepara-c98a3d?style=flat-square&logo=googlemaps&logoColor=white" alt="Mayong, Jepara"/>
-  <img src="https://img.shields.io/badge/status-siap%20relokasi%20ke%20Jakarta-7a1f2b?style=flat-square" alt="Siap relokasi ke Jakarta"/>
+  <img src="https://img.shields.io/badge/fokus-IT%20Support%20%26%20Teknisi%20Elektronik-7a1f2b?style=flat-square" alt="Fokus IT Support dan Teknisi Elektronik"/>
 </p>
 
 ## Yoo, kenalin dulu 👋
@@ -66,6 +66,6 @@ Semua cerita lengkapnya — pengalaman, keahlian, proyek — ada di portofolio g
 
 👉 **[dimdevtech.github.io](https://dimdevtech.github.io)**
 
-Lagi nyari peluang kerja IT support / teknisi elektronik di Jakarta dan siap relokasi. Kalau ada perangkat atau proyek yang butuh dipegang orang yang paham hardware sekaligus software, gas ngobrol. ⚡
+Lagi nyari peluang kerja IT support / teknisi elektronik di Jakarta. Kalau ada perangkat atau proyek yang butuh dipegang orang yang paham hardware sekaligus software, gas ngobrol. ⚡
 
 <p align="center"><code>DSN-REV.2026 · SIG OK · TEKAN P BUAT POWER TEST DI PORTOFOLIO</code></p>
