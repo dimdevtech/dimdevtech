@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="Dimas Satrio Nurindho — Teknisi Elektronik & IT Support" width="100%"/>
+  <img src="banner-v2.svg" alt="Dimas Satrio Nurindho — Teknisi Elektronik & IT Support" width="100%"/>
 </p>
 
 <p align="center">
