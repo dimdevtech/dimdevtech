@@ -7,39 +7,44 @@
     </linearGradient>
   </defs>
   <rect width="1200" height="320" fill="url(#board)"/>
-  <!-- copper traces, 45 degrees -->
-  <g fill="none" stroke="#c98a3d" stroke-width="3" opacity="0.85">
-    <polyline points="0,52 180,52 232,104 420,104"/>
-    <polyline points="0,268 140,268 196,212 360,212"/>
-    <polyline points="1200,64 1020,64 968,116 820,116"/>
-    <polyline points="1200,252 1060,252 1004,196 880,196"/>
-    <polyline points="520,0 520,44 564,88"/>
-    <polyline points="700,320 700,276 656,232"/>
+
+  <!-- copper traces: corners only, center stays clean -->
+  <g fill="none" stroke="#c98a3d" stroke-width="3" opacity="0.9">
+    <polyline points="24,58 150,58 196,104 196,150"/>
+    <polyline points="24,262 150,262 196,216 196,186"/>
+    <polyline points="1176,58 1050,58 1004,104 1004,150"/>
+    <polyline points="1176,262 1050,262 1004,216 1004,186"/>
   </g>
   <g fill="none" stroke="#e3b264" stroke-width="1.6" opacity="0.55">
-    <polyline points="0,84 150,84 196,130 330,130"/>
-    <polyline points="1200,220 1090,220 1044,174 920,174"/>
-    <polyline points="60,320 60,240 116,184"/>
-    <polyline points="1140,0 1140,92 1084,148"/>
+    <polyline points="24,88 120,88 158,126 158,168"/>
+    <polyline points="24,232 120,232 158,194"/>
+    <polyline points="1176,88 1080,88 1042,126 1042,168"/>
+    <polyline points="1176,232 1080,232 1042,194"/>
   </g>
-  <!-- vias -->
+
+  <!-- vias at trace ends -->
   <g fill="#0b3d2e" stroke="#e3b264" stroke-width="2.4">
-    <circle cx="420" cy="104" r="7"/><circle cx="360" cy="212" r="7"/>
-    <circle cx="820" cy="116" r="7"/><circle cx="880" cy="196" r="7"/>
-    <circle cx="564" cy="88" r="6"/><circle cx="656" cy="232" r="6"/>
-    <circle cx="116" cy="184" r="6"/><circle cx="1084" cy="148" r="6"/>
+    <circle cx="196" cy="158" r="7"/>
+    <circle cx="196" cy="178" r="7"/>
+    <circle cx="1004" cy="158" r="7"/>
+    <circle cx="1004" cy="178" r="7"/>
+    <circle cx="158" cy="176" r="5.5"/>
+    <circle cx="1042" cy="176" r="5.5"/>
   </g>
-  <!-- LEDs -->
-  <circle cx="72" cy="52" r="6" fill="#7ee787"/>
-  <circle cx="1128" cy="252" r="6" fill="#f2c14e"/>
-  <circle cx="72" cy="268" r="6" fill="#f2c14e"/>
-  <circle cx="1128" cy="64" r="6" fill="#7ee787"/>
-  <!-- silkscreen text -->
+
+  <!-- LEDs on the outer traces -->
+  <circle cx="72" cy="58" r="6" fill="#7ee787"/>
+  <circle cx="1128" cy="58" r="6" fill="#7ee787"/>
+  <circle cx="72" cy="262" r="6" fill="#f2c14e"/>
+  <circle cx="1128" cy="262" r="6" fill="#f2c14e"/>
+
+  <!-- silkscreen text, clear of all traces -->
   <g font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" fill="#f4ecd8">
-    <text x="600" y="86" text-anchor="middle" font-size="19" letter-spacing="6" fill="#e3b264">DSN-REV.2026 · MAYONG, JEPARA → JAKARTA</text>
-    <text x="600" y="152" text-anchor="middle" font-size="58" font-weight="700" letter-spacing="2">DIMAS SATRIO NURINDHO</text>
-    <text x="600" y="202" text-anchor="middle" font-size="25" letter-spacing="3">TEKNISI ELEKTRONIK &amp; IT SUPPORT</text>
-    <text x="600" y="248" text-anchor="middle" font-size="20" fill="#bfe3d2">hardware, software, sama soldering — satu otak</text>
+    <text x="600" y="82" text-anchor="middle" font-size="18" letter-spacing="6" fill="#e3b264">DSN-REV.2026 · MAYONG, JEPARA</text>
+    <text x="600" y="150" text-anchor="middle" font-size="54" font-weight="700" letter-spacing="1">DIMAS SATRIO NURINDHO</text>
+    <text x="600" y="200" text-anchor="middle" font-size="24" letter-spacing="3">TEKNISI ELEKTRONIK &amp; IT SUPPORT</text>
+    <text x="600" y="246" text-anchor="middle" font-size="19" fill="#bfe3d2">hardware, software, sama soldering — satu otak</text>
   </g>
+
   <rect x="24" y="24" width="1152" height="272" fill="none" stroke="#f4ecd8" stroke-width="1.4" opacity="0.35"/>
 </svg>
