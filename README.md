@@ -55,6 +55,6 @@ Semua cerita lengkapnya — pengalaman, keahlian, proyek — ada di portofolio g
 
 👉 **[dimdevtech.github.io](https://dimdevtech.github.io)**
 
-Lagi nyari peluang kerja IT support / teknisi elektronik di Jakarta. Kalau ada perangkat atau proyek yang butuh dipegang orang yang paham hardware sekaligus software, gas ngobrol. ⚡
+Lagi terbuka untuk peluang kerja IT support / teknisi elektronik. Kalau ada perangkat atau proyek yang butuh dipegang orang yang paham hardware sekaligus software, gas ngobrol. ⚡
 
 <p align="center"><code>DSN-REV.2026 · SIG OK · TEKAN P BUAT POWER TEST DI PORTOFOLIO</code></p>
