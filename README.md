@@ -8,7 +8,7 @@
 
 ## Halo, aku Dimas
 
-Aku tinggal di Mayong, Jepara. Lulusan SMK elektronika tahun 2024, dan sejak itu kerjaanku nggak jauh-jauh dari barang rusak.
+Aku lulusan SMK elektronika tahun 2024, dan sejak itu kerjaanku nggak jauh-jauh dari barang rusak.
 
 Biasanya HP orang yang mati total, laptop yang nggak mau nyala, PC yang bunyi bip doang, kadang kipas angin atau rice cooker tetangga. Aku lebih suka cari dulu komponen mana yang bermasalah sebelum ganti part, soalnya seringnya yang rusak cuma satu komponen kecil. Soldering udah jadi kegiatan harian, bau timahnya udah biasa.
 
